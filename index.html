@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Biodata Fadel</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f3f6fb;
+}
+
+/* ===== CARD LANDSCAPE ===== */
+.card{
+    width:760px;
+    max-width:95%;
+    padding:32px 36px;
+    border-radius:14px;
+    background:white;
+    box-shadow:0 8px 24px rgba(0,0,0,0.08);
+
+    display:flex;
+    gap:32px;
+    color:#222;
+}
+
+/* ===== LEFT PANEL ===== */
+.left{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    border-right:1px solid #e5e5e5;
+    padding-right:20px;
+}
+
+.left h1{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:16px;
+}
+
+/* FOTO */
+.profile-img{
+    width:180px;              /* lebih besar */
+    height:230px;             /* lebih besar */
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.15);
+    align-self:center;        
+    margin-top:35px;          /* turun sedikit */
+}
+
+/* ===== RIGHT PANEL ===== */
+.right{
+    flex:2;
+}
+
+.right p{
+    margin:8px 0;
+    line-height:1.6;
+    font-size:14px;
+}
+
+.label{
+    font-weight:600;
+}
+
+ul{
+    margin-left:18px;
+    margin-top:6px;
+    margin-bottom:10px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="left">
+        <h1>Biodata Diri</h1>
+        <img src="fadel.jpg" alt="Foto Fadel" class="profile-img">
+    </div>
+
+    <div class="right">
+
+        <p><span class="label">Nama :</span> Fadel John Gabriel Takaendengan</p>
+        <p><span class="label">Tempat, Tanggal Lahir :</span> Manado, 28-02-2008</p>
+        <p><span class="label">Umur :</span> 18 tahun</p>
+        <p><span class="label">Alamat :</span> Perumahan Camar Buha Blok A</p>
+        <p><span class="label">Nomor Telepon :</span> 0896-7572-8427</p>
+        <p><span class="label">Email :</span> fadelgabriel3@gmail.com</p>
+
+        <p class="label">Riwayat Pendidikan :</p>
+        <ul>
+            <li>TK YAPIM Manado (2012 – 2013)</li>
+            <li>SDN 3 Manado (2013 – 2019)</li>
+            <li>SMP Negeri 5 Manado (2019 – 2022)</li>
+            <li>SMA Negeri 3 Manado (2022 – 2025)</li>
+            <li>Politeknik Negeri Manado (2025-Sekarang)</li>
+        </ul>
+
+        <p><span class="label">Hobi :</span> Jogging, gym, dan bermain gitar</p>
+
+    </div>
+
+</div>
+
+</body>
+</html>
